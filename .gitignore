@@ -1,0 +1,46 @@
+# Secrets and credentials (never commit)
+*.env
+.env*
+*.pem
+*.key
+*.keytab
+*.pfx
+*.crt
+secrets/
+vault-tokens/
+*.tfvars
+!example.tfvars
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform.lock.hcl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Java
+target/
+*.class
+.gradle/
+build/
+
+# Node / React
+node_modules/
+dist/
+
+# Ansible
+*.retry
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
