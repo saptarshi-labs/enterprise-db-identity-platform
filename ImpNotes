@@ -1,7 +1,0 @@
-# How to mapped the GitHub Repo with local laptop artifact
-
-git init -b main
-git add .
-git commit -m "Initial scaffold: phases and modules"
-git remote add origin https://github.com/saptarshi-labs/enterprise-db-identity-platform.git
-git push -u origin main
