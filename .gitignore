@@ -17,7 +17,8 @@ ImpNotes
 *.tfstate
 *.tfstate.*
 crash.log
-.terraform.lock.hcl
+tfplan
+tfplan.txt
 
 # Python
 __pycache__/

@@ -66,8 +66,8 @@ variable "tags" {
   type        = map(string)
   description = "Tags appiled to each resource"
   default = {
-      project = "enterprise-db-identity-platform"
-      owner = "saptarshi"
-      env = "lab"
+    project = "enterprise-db-identity-platform"
+    owner   = "saptarshi"
+    env     = "lab"
   }
 }
