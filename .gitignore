@@ -10,6 +10,7 @@ secrets/
 vault-tokens/
 *.tfvars
 !example.tfvars
+ImpNotes
 
 # Terraform
 .terraform/
