@@ -1,7 +1,7 @@
 resource "azurerm_public_ip" "pip_vm_control" {
     name = "${var.prefix}-pip-vm-control"
     location = azurerm_resource_group.rg_lab.location
-    resource_group_name = azurerm_resource_group.rg_lab.location
+    resource_group_name = azurerm_resource_group.rg_lab.name
     allocation_method = "Static"
     sku = "Standard"
     tags = var.tags
@@ -27,8 +27,8 @@ resource "azurerm_linux_virtual_machine" "vm_control" {
     resource_group_name = azurerm_resource_group.rg_lab.name
     size = var.control_vm_size
     admin_username = var.admin_user_name
-    azurerm_linux_virtual_machine = true
-    network_interface_id = [azurerm_network_interface.nic_vm_control.id]
+    disable_password_authentication = true
+    network_interface_ids = [azurerm_network_interface.nic_vm_control.id]
     tags = var.tags
 
     admin_ssh_key {

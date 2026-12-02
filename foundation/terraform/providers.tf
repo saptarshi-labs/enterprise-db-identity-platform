@@ -1,6 +1,6 @@
 provider "azurerm" {
     features{}
 
-    subcription_id = var.subcription_id
+    subscription_id = var.subscription_id
     resource_provider_registrations = "none"
 }
