@@ -51,6 +51,7 @@ In Stages 1 to 2 it also hosts single dev instances of MongoDB, PostgreSQL and N
 - An SSH key pair at `~/.ssh/id_ed25519` (`ssh-keygen -t ed25519`)
 - Quota in Central India: Standard Bsv2 family vCPUs of at least 2
 
+AzureRM 5.x does not register resource providers automatically. This subscription already had Microsoft.Compute, Microsoft.Network and Microsoft.DevTestLab registered (checked on 2 Dec 2026)
 ## Setup
 
 1. Copy the template and fill in your values:
@@ -64,8 +65,8 @@ In Stages 1 to 2 it also hosts single dev instances of MongoDB, PostgreSQL and N
    terraform init
    terraform fmt
    terraform validate
-   terraform plan
-   terraform apply
+   terraform plan -out=tfplan
+   terraform apply tfplan
    ```
 3. Connect:
    ```

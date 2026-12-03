@@ -1,0 +1,25 @@
+# Default: let Git detect text files and normalise line endings
+* text=auto
+
+# Files that run or are read on Linux: always LF
+*.sh    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.j2    text eol=lf
+*.py    text eol=lf
+*.tf    text eol=lf
+*.cfg   text eol=lf
+*.ini   text eol=lf
+
+# Files that run on Windows: always CRLF
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Binary files: never touch
+*.docx  binary
+*.xlsx  binary
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.zip   binary
