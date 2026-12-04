@@ -1,0 +1,27 @@
+# Purpose: common settings for all environments, plus per-environment settings under env_settings.
+
+# Shared parameters for every environment
+#mongdb parameters
+mongodb_version: "7.0"
+mongodb_port: 27017
+mongodb_admin_user: "mongoadmin"
+
+#postgresql parameters
+postgresql_version: "16"
+postgresql_port: 5432
+postgresql_admin_user: "postgres"
+
+#Neo4j parameters
+neo4j_version: "5.26"
+neo4j_bolt_port: 7687
+neo4j_http_port: 7474
+neo4j_admin_user: "neo4j"
+
+env_settings:
+# For Dev env specific
+  dev:
+    db_bind_ip: "127.0.0.1"
+    mongodb_cache_size_gb: 1
+    postgresql_shared_buffers: "512MB"
+    neo4j_heap_size: "1g"
+    neo4j_pagecache_size: "512m"
